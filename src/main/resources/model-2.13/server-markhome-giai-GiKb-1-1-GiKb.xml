@@ -54,7 +54,7 @@
 						<MinorVersion Name="1" >
 <SchemaDef Name="GiKb"
 		DbName="GiKb11"
-		Description="Guided Intelligence Architecture Implementation Fractal GiKb"
+		Description="Guided Intelligence Architecture Implementation Fractal GiKb Knowledge Base"
 		CopyrightHolder="Mark Stephen Sobkow"
 		CopyrightPeriod="2016-2027"
 		AuthorEMail="mark.sobkow@gmail.com"
