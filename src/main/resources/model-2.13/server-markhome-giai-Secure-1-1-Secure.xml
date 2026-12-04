@@ -202,9 +202,8 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 		<EnumTag Name="Locked" EnumCode="5" />
 	</EnumType>
 
-	<DbKeyHash256Gen Name="ClusterIdGen"
+	<DbKeyHash384Gen Name="ClusterIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="101"
 			BlockSize="1"
 			CodeVis="Public" />
@@ -302,59 +301,51 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			BlockSize="1"
 			CodeVis="Public" />
 
-	<DbKeyHash256Gen Name="SecSessionIdGen"
+	<DbKeyHash384Gen Name="SecSessionIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="107"
 			BlockSize="1"
 			CodeVis="Public" />
 
-	<DbKeyHash256Gen Name="SecUserIdGen"
+	<DbKeyHash384Gen Name="SecUserIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="108"
 			BlockSize="1"
 			CodeVis="Public" />
 
-	<DbKeyHash256Gen Name="TenantIdGen"
+	<DbKeyHash384Gen Name="TenantIdGen"
 			IsNullable="false"
 			DbName="TenantIdGenSeq"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="109"
 			BlockSize="1"
 			CodeVis="Public" />
 
-	<DbKeyHash256Gen Name="SecSysGrpIdGen"
+	<DbKeyHash384Gen Name="SecSysGrpIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="110"
 			BlockSize="1"
 			CodeVis="Public" />
 
-	<DbKeyHash256Gen Name="SecClusGrpIdGen"
+	<DbKeyHash384Gen Name="SecClusGrpIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="111"
 			BlockSize="1"
 			CodeVis="Protected" />
 
-	<DbKeyHash256Gen Name="SecClusRoleIdGen"
+	<DbKeyHash384Gen Name="SecClusRoleIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="112"
 			BlockSize="1"
 			CodeVis="Protected" />
 
-	<DbKeyHash256Gen Name="SecTentGrpIdGen"
+	<DbKeyHash384Gen Name="SecTentGrpIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="113"
 			BlockSize="1"
 			CodeVis="Protected" />
 
-	<DbKeyHash256Gen Name="SecTentRoleIdGen"
+	<DbKeyHash384Gen Name="SecTentRoleIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="114"
 			BlockSize="1"
 			CodeVis="Protected" />

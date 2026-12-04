@@ -172,9 +172,12 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			RefModelName="server-markhome-giai-InterNet-1-1-InterNet"
 			IncludeRoot="server.markhome.giai.InterNet.1.1.InterNet" />
 
-	<DbKeyHash256Gen Name="ChainIdGen"
+	<SchemaRef Name="GiKb"
+			RefModelName="server-markhome-giai-Fractal-1-1-GiKb"
+			IncludeRoot="server.markhome.giai.Fractal.1.1.GiKb" />
+
+	<DbKeyHash384Gen Name="ChainIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1006"
 			BlockSize="1" />
 
@@ -183,15 +186,13 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			MaxLen="127"
 			InitValue="" />
 
-	<DbKeyHash256Gen Name="EnumTagIdGen"
+	<DbKeyHash384Gen Name="EnumTagIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1005"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="IndexColIdGen"
+	<DbKeyHash384Gen Name="IndexColIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1002"
 			BlockSize="1" />
 
@@ -209,21 +210,18 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			MaxLen="192"
 			InitValue="" />
 
-	<DbKeyHash256Gen Name="ParamIdGen"
+	<DbKeyHash384Gen Name="ParamIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1007"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="RelationColIdGen"
+	<DbKeyHash384Gen Name="RelationColIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1003"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="TweakIdGen"
+	<DbKeyHash384Gen Name="TweakIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1008"
 			BlockSize="1" />
 
@@ -274,9 +272,8 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 		<EnumTag Name="Private" />
 	</EnumType>
 
-	<DbKeyHash256Gen Name="ScopeIdGen"
+	<DbKeyHash384Gen Name="ScopeIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1001"
 			BlockSize="1" />
 
@@ -302,15 +299,13 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 		<EnumTag Name="TentRole" />
 	</EnumType>
 
-	<DbKeyHash256Gen Name="ValueIdGen"
+	<DbKeyHash384Gen Name="ValueIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1004"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="RoleIdGen"
+	<DbKeyHash384Gen Name="RoleIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="1005"
 			BlockSize="1" />
 

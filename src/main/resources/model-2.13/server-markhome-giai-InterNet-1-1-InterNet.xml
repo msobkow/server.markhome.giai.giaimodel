@@ -177,9 +177,8 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			MaxLen="1024"
 			InitValue="" />
 
-	<DbKeyHash256Gen Name="MajorVersionIdGen"
+	<DbKeyHash384Gen Name="MajorVersionIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="205"
 			BlockSize="1" />
 
@@ -191,33 +190,28 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			Slice="208"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="MinorVersionIdGen"
+	<DbKeyHash384Gen Name="MinorVersionIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="206"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="SubProjectIdGen"
+	<DbKeyHash384Gen Name="SubProjectIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="204"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="TldIdGen"
+	<DbKeyHash384Gen Name="TldIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="200"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="TopDomainIdGen"
+	<DbKeyHash384Gen Name="TopDomainIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="201"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="TopProjectIdGen"
+	<DbKeyHash384Gen Name="TopProjectIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="203"
 			BlockSize="1" />
 
@@ -229,9 +223,8 @@ SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-licen
 			Slice="209"
 			BlockSize="1" />
 
-	<DbKeyHash256Gen Name="LicenseIdGen"
+	<DbKeyHash384Gen Name="LicenseIdGen"
 			IsNullable="false"
-			InitValue="0000000000000000000000000000000000000000000000000000000000000000"
 			Slice="207"
 			BlockSize="1" />
 
